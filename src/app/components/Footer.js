@@ -28,7 +28,7 @@ export default function Footer(){
 
           <div className="pbo-footcol">
             <h4>Connect</h4>
-            <a href="mailto:info@gavinstephens.com">Email Me</a>
+            <a href="mailto:info@gavinstephens.ca">Email Me</a>
             <a href="https://linktr.ee/gavinstephens" target="_blank" rel="noopener noreferrer">Linktree</a>
           </div>
         </div>

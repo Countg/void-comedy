@@ -47,7 +47,7 @@ const CONFIG = {
   bio: "Existential comedian. Afro-absurdist. I make comedy for people who hate propaganda and still want to laugh.",
 
   // Booking / collab contact email, shown small at the very bottom.
-  bookingEmail: "info@gavinstephens.com",
+  bookingEmail: "info@gavinstephens.ca",
 
   // Manifesto blurb — shown smallest, last thing on the page.
   manifesto:
